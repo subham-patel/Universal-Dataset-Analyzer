@@ -113,7 +113,7 @@ Follow these steps to run the project on your computer.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Universal-Dataset-Analyzer.git
+git clone https://github.com/subham-patel/Universal-Dataset-Analyzer
 ```
 
 ### Step 2: Navigate to the Project Folder
